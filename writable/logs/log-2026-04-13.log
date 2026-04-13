@@ -1,0 +1,41 @@
+ERROR - 2026-04-13 00:05:19 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in C:\Users\sai akkudasu\OneDrive\Desktop\survey-system\codeigniter4-framework-b3359be\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\Users\sai akkudasu\OneDrive\Desktop\survey-system\codeigniter4-framework-b3359be\system\Database\MySQLi\Connection.php(201): mysqli->real_connect()
+#1 C:\Users\sai akkudasu\OneDrive\Desktop\survey-system\codeigniter4-framework-b3359be\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 C:\Users\sai akkudasu\OneDrive\Desktop\survey-system\codeigniter4-framework-b3359be\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\sai akkudasu\OneDrive\Desktop\survey-system\codeigniter4-framework-b3359be\app\Controllers\Survey.php(13): CodeIgniter\Database\BaseConnection->query()
+#4 C:\Users\sai akkudasu\OneDrive\Desktop\survey-system\codeigniter4-framework-b3359be\system\CodeIgniter.php(951): App\Controllers\Survey->view()
+#5 C:\Users\sai akkudasu\OneDrive\Desktop\survey-system\codeigniter4-framework-b3359be\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#6 C:\Users\sai akkudasu\OneDrive\Desktop\survey-system\codeigniter4-framework-b3359be\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#7 C:\Users\sai akkudasu\OneDrive\Desktop\survey-system\codeigniter4-framework-b3359be\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#8 C:\Users\sai akkudasu\OneDrive\Desktop\survey-system\codeigniter4-framework-b3359be\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#9 C:\Users\sai akkudasu\OneDrive\Desktop\survey-system\codeigniter4-framework-b3359be\public\index.php(59): CodeIgniter\Boot::bootWeb()
+#10 C:\Users\sai akkudasu\OneDrive\Desktop\survey-system\codeigniter4-framework-b3359be\system\rewrite.php(44): require_once('...')
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: NO) in C:\Users\sai akkudasu\OneDrive\Desktop\survey-system\codeigniter4-framework-b3359be\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\Users\sai akkudasu\OneDrive\Desktop\survey-system\codeigniter4-framework-b3359be\system\Database\BaseConnection.php(555): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 C:\Users\sai akkudasu\OneDrive\Desktop\survey-system\codeigniter4-framework-b3359be\system\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\sai akkudasu\OneDrive\Desktop\survey-system\codeigniter4-framework-b3359be\app\Controllers\Survey.php(13): CodeIgniter\Database\BaseConnection->query()
+#3 C:\Users\sai akkudasu\OneDrive\Desktop\survey-system\codeigniter4-framework-b3359be\system\CodeIgniter.php(951): App\Controllers\Survey->view()
+#4 C:\Users\sai akkudasu\OneDrive\Desktop\survey-system\codeigniter4-framework-b3359be\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+#5 C:\Users\sai akkudasu\OneDrive\Desktop\survey-system\codeigniter4-framework-b3359be\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+#6 C:\Users\sai akkudasu\OneDrive\Desktop\survey-system\codeigniter4-framework-b3359be\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#7 C:\Users\sai akkudasu\OneDrive\Desktop\survey-system\codeigniter4-framework-b3359be\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#8 C:\Users\sai akkudasu\OneDrive\Desktop\survey-system\codeigniter4-framework-b3359be\public\index.php(59): CodeIgniter\Boot::bootWeb()
+#9 C:\Users\sai akkudasu\OneDrive\Desktop\survey-system\codeigniter4-framework-b3359be\system\rewrite.php(44): require_once('...')
+#10 {main}
+CRITICAL - 2026-04-13 00:05:19 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: NO)
+[Method: GET, Route: survey/test-survey]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\BaseConnection->initialize()
+ 2 APPPATH\Controllers\Survey.php(13): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Survey->view()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController()
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\sai akkudasu\\OneDrive\\Desktop\\survey-system\\codeigniter4-framework-b3359be\\public\\index.php')
